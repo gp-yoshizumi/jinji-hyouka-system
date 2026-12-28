@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>見積もり作成の依頼｜人事評価システム化サービス</title>
+<meta name="description" content="人事評価システム化サービスの見積もり作成を依頼するフォームです。秘密保持契約の締結、オンラインのヒアリング、見積もりの提出の順に進みます。">
+<meta property="og:title" content="見積もり作成の依頼｜人事評価システム化サービス">
+<meta property="og:description" content="人事評価システム化サービスの見積もり作成を依頼するフォームです。秘密保持契約の締結、オンラインのヒアリング、見積もりの提出の順に進みます。">
+<meta property="og:type" content="website">
+<link rel="icon" href="https://gerbera.co.jp/wp-content/uploads/2018/02/2f335da3d7c995aab3c3494ca8b083d1-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="index.html"><img src="assets/logo.png" width="900" height="300" alt="ガルベラ・パートナーズ"><span>人事評価システム化サービス</span></a>
+<nav aria-label="サイト内の案内"><a href="index.html#items">システムに載せるもの</a><a href="index.html#demo">デモ</a><a href="index.html#flow">進め方</a><a href="index.html#price">料金</a><a href="index.html#security">セキュリティ</a><a href="index.html#faq">よくある質問</a></nav>
+<a class="btn" href="estimate.html">見積もり作成を依頼する</a>
+<details class="menu"><summary>メニュー</summary><div><a href="index.html#items">システムに載せるもの</a><a href="index.html#demo">デモ</a><a href="index.html#flow">進め方</a><a href="index.html#price">料金</a><a href="index.html#security">セキュリティ</a><a href="index.html#faq">よくある質問</a></div></details>
+</div></header>
+<main>
+<section class="band est"><div class="in"><h1>見積もり作成を依頼する</h1>
+<p class="intro">ご依頼のあとは、次の順に進みます。評価シートや社員の情報は、秘密保持契約を結ぶまでお送りいただく必要はありません。</p>
+<ol class="three"><li><b>秘密保持契約の締結</b><span>評価シートを見せていただく前に、契約を結びます。</span></li><li><b>オンラインでヒアリング</b><span>評価制度と、いまの運用のやり方をうかがいます。</span></li><li><b>見積もりの提出</b><span>作るものの範囲と金額をまとめて提出します。</span></li></ol></div></section>
+<section class="band pale"><div class="in formbox"><h2>申請フォーム</h2>
+<p class="msg" id="ready" hidden>ただいま受付の準備中のため、このフォームからはまだ送信できません。お急ぎの場合は、<a href="https://gerbera.co.jp/contact/">公式サイトのお問い合わせフォーム</a>をご利用ください。</p>
+<form id="estimate" novalidate>
+<div class="f" data-need="company" data-say="会社名をご記入ください。"><label for="company">会社名 <em>必須</em></label><input id="company" name="company" autocomplete="organization" maxlength="200"><p class="err" role="alert" hidden></p></div>
+<div class="f"><label for="dept">部署・役職</label><input id="dept" name="dept" autocomplete="organization-title" maxlength="100"></div>
+<div class="f" data-need="person" data-say="お名前をご記入ください。"><label for="person">お名前 <em>必須</em></label><input id="person" name="person" autocomplete="name" maxlength="100"><p class="err" role="alert" hidden></p></div>
+<div class="f" data-need="email" data-say="メールアドレスをご記入ください。"><label for="email">メールアドレス <em>必須</em></label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-h"><p class="hint" id="email-h">勤務先のメールアドレスをご記入ください。フリーメールアドレスからのお問い合わせはお受けしておりません。</p><p class="err" role="alert" hidden></p></div>
+<div class="f" data-need="people" data-say="人数を選んでください。"><label for="people">評価の対象になる人数 <em>必須</em></label><select id="people" name="people"><option value="">選んでください</option><option>40人以下</option><option>41〜100人</option><option>101〜200人</option><option>201人以上</option></select><p class="err" role="alert" hidden></p></div>
+<div class="f"><label for="steps">評価の段階</label><select id="steps" name="steps"><option value="">選んでください</option><option>一次まで</option><option>二次まで</option><option>三次まで</option><option>四次以上</option><option>わからない</option></select></div>
+<div class="f"><label for="pay">お支払いのご希望</label><select id="pay" name="pay"><option value="">選んでください</option><option>最初にまとめて支払う</option><option>1年間の保守を付ける</option><option>月額で支払う</option><option>決めていない</option></select></div>
+<div class="f" data-need="nda" data-say="秘密保持契約書の進め方を選んでください。"><label for="nda">秘密保持契約書 <em>必須</em></label><select id="nda" name="nda"><option value="">選んでください</option><option>ガルベラのひな形を使う</option><option>自社のひな形を使う</option><option>相談して決める</option></select><p class="hint" id="nda-h">最初に締結する契約書です。どちらのひな形でも進められます。</p><p class="err" role="alert" hidden></p></div>
+<div class="f"><label for="when">ヒアリングのご希望日時</label><textarea id="when" name="when" rows="3" maxlength="500" placeholder="例：平日の午後、来週の火曜日か水曜日"></textarea><p class="hint" id="when-h">オンラインで行います。候補をいくつかお書きください。</p></div>
+<div class="f"><label for="body">ご要望</label><textarea id="body" name="body" rows="5" maxlength="4000" placeholder="例：次の評価から使いたい。評価シートは等級ごとに5種類ある。"></textarea></div>
+<div class="trap" aria-hidden="true"><label for="website">この欄には何も書かないでください</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<div class="f" data-need="agree" data-say="ご確認のうえ、チェックを入れてください。"><label class="agree"><input type="checkbox" name="agree"><span><a href="https://gerbera.co.jp/about/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>を確認し、個人情報の取り扱いに同意します。</span></label><p class="err" role="alert" hidden></p></div>
+<div class="sendbox"><button class="btn" id="send">見積もり作成を依頼する</button><p class="msg" id="msg" role="status" hidden></p></div>
+</form></div></section>
+</main>
+<footer class="foot"><div class="in">
+<div class="who"><div><b>株式会社ガルベラ・パートナーズ</b><br>代表者 吉住 幸延　設立 2005年11月15日</div><img src="assets/logo.png" width="900" height="300" alt="ガルベラ・パートナーズ"></div>
+<section><h2>国内の拠点</h2><div class="off"><div><h3>東京事務所</h3>〒105-0001<br>東京都港区虎ノ門3丁目23番6号<br>RBM虎ノ門ビル7階<br><a href="https://goo.gl/maps/kLSZC39JwkiVoqDz9" target="_blank" rel="noopener">地図を見る</a></div><div><h3>大阪事務所</h3>〒550-0012<br>大阪府大阪市西区立売堀1丁目2番12号<br>本町平成ビル9階<br><a href="https://goo.gl/maps/3VRbTerpn632" target="_blank" rel="noopener">地図を見る</a></div><div><h3>福岡事務所</h3>〒812-0013<br>福岡県福岡市博多区博多駅東1丁目5番8号<br>モアグランド博多ビル4階<br><a href="https://goo.gl/maps/tLXLLWnyLVn" target="_blank" rel="noopener">地図を見る</a></div><div><h3>名古屋事務所</h3>〒460-0008<br>愛知県名古屋市中区栄5丁目26番39号<br>GS栄ビル3階<br><a href="https://maps.app.goo.gl/xsNjFx8eBTwTS4xW6" target="_blank" rel="noopener">地図を見る</a></div></div></section>
+<section><h2>ガルベラ・パートナーズグループ</h2><div class="corp">
+<div><h3>コンサルティング会社</h3><ul><li><a href="https://gerbera.co.jp/gerbera-partners/">株式会社ガルベラ・パートナーズ</a></li><li><a href="https://gerbera.co.jp/am/">株式会社ガルベラ・アセットマネジメント</a></li><li><a href="https://gerbera.co.jp/enjoint/">株式会社エンジョイント</a></li></ul></div>
+<div><h3>国家資格関連法人</h3><ul><li><a href="https://gerbera.co.jp/zeirishi/">税理士法人ガルベラ・パートナーズ</a></li><li><a href="https://gerbera.co.jp/shakaihokenroumushi/">社会保険労務士法人ガルベラ・パートナーズ</a></li><li><a href="https://gerbera.co.jp/gyouseishoshi/">行政書士法人ガルベラ・パートナーズ</a></li></ul></div>
+<div><h3>海外法人</h3><ul><li><a href="https://gerbera.co.jp/shanghai/">大丁草企業管理諮詢（上海）有限公司</a></li><li><a href="https://gerbera.co.jp/shanghai/">大丁草貿易（上海）有限公司</a></li><li><a href="https://gerbera.co.jp/hongkong_taiwan/">大丁草国際集団（香港）有限公司</a></li><li><a href="https://gerbera.co.jp/hongkong_taiwan/">台湾大丁草企業管理諮詢股份有限公司</a></li><li><a href="https://gerbera.co.jp/thailand_vietnam/">GERBERA PARTNERS THAILAND Co.,LTD.<span class="nw">（タイ）</span></a></li><li><a href="https://gerbera.co.jp/thailand_vietnam/">GERBERA PARTNERS VIETNAM Co.,LTD.<span class="nw">（ベトナム）</span></a></li><li><a href="https://gerbera.co.jp/USA/">GERBERA PARTNERS USA INC.<span class="nw">（アメリカ）</span></a></li><li><a href="https://gerbera.co.jp/Singapore/">GERBERA INTERNATIONAL PTE LTD.<span class="nw">（シンガポール）</span></a></li></ul></div>
+</div></section>
+<section><h2>情報セキュリティ（ISMS）</h2><div class="isms"><img src="assets/isms.jpg" width="732" height="284" alt="ISO27001 認証マーク（GCC）"><p>ガルベラ・パートナーズグループは、情報セキュリティの国際規格 ISO27001 の認証を取得しています。認証番号 JP31107-I-1<br>お客様情報の適正な管理を義務付け、毎年、認証機関の審査を受けています。</p></div></section>
+<div class="links"><a href="security.html">情報セキュリティ方針</a><a href="https://gerbera.co.jp/about/privacy/">プライバシーポリシー</a><a href="https://gerbera.co.jp/about/">グループ概要</a><a href="https://gerbera.co.jp/">ガルベラ・パートナーズ 公式サイト</a><a href="https://gerbera.co.jp/contact/">お問い合わせ</a></div>
+<p class="copy">© Gerbera Partners Co., Ltd.</p>
+</div></footer>
+<script src="app.js"></script>
+<script src="estimate.js"></script>
+</body>
+</html>
