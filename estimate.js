@@ -1,5 +1,5 @@
 /* 見積もり依頼フォーム。受付側（Apps Script ウェブアプリ）の URL を、公開後にここへ入れる */
-const ENDPOINT = '';
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzjKkMyyA4I-zQTaKUBMhtFb-taD4z_k7wHKIdLqPu-eh5SpuMcVXsEJmDfBfisOaoG/exec';
 
 const FREE_DOMAINS = ['gmail.com', 'googlemail.com', 'yahoo.co.jp', 'yahoo.com', 'yahoo.ne.jp', 'ymail.ne.jp', 'ymail.com',
   'hotmail.com', 'hotmail.co.jp', 'outlook.com', 'outlook.jp', 'live.jp', 'live.com', 'msn.com',
