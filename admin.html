@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>紹介コードの管理｜人事評価システム化サービス</title>
+<link rel="icon" href="https://gerbera.co.jp/wp-content/uploads/2018/02/2f335da3d7c995aab3c3494ca8b083d1-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body class="adm">
+<header class="top"><div class="in"><a class="brand" href="index.html"><img src="assets/logo.png" width="900" height="300" alt="ガルベラ・パートナーズ"></a><button class="btn sub" id="logout" hidden>ログアウト</button></div></header>
+<main class="band pale">
+<section class="in login" id="login"><h1>紹介コードの管理</h1>
+<p class="intro">管理者のパスワードを入力してください。</p>
+<form id="loginForm"><div class="f"><label for="password">パスワード</label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+<div class="sendbox"><button class="btn">ログイン</button><p class="msg" id="loginMsg" role="status" hidden></p></div></form></section>
+<section class="in" id="manage" hidden><h1>紹介コードの管理</h1>
+<p class="intro">ここで登録したコードだけが、見積もり依頼のフォームで使えます。</p>
+<form id="codeForm" class="card" novalidate><h2 id="formTitle">新しく登録する</h2>
+<div class="grid">
+<div class="f"><label for="date">設定日</label><input id="date" name="date" type="date" required></div>
+<div class="f"><label for="company">会社名</label><input id="company" name="company" maxlength="200" autocomplete="off" required></div>
+<div class="f"><label for="person">担当者名</label><input id="person" name="person" maxlength="100" autocomplete="off" required></div>
+<div class="f"><label for="email">メールアドレス</label><input id="email" name="email" type="email" maxlength="254" autocomplete="off" required></div>
+<div class="f wide"><label for="code">紹介コード</label><div class="pair"><input id="code" name="code" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="code-h" required><button type="button" class="btn sub" id="make">自動で作る</button></div><p class="hint" id="code-h">半角の英数字とハイフンで4〜20文字。大文字と小文字は区別しません。</p></div>
+</div>
+<div class="acts"><button class="btn" id="save">登録する</button><button type="button" class="btn sub" id="cancel" hidden>直すのをやめる</button></div>
+<p class="msg" id="codeMsg" role="status" hidden></p></form>
+<h2 class="lh">登録済みの紹介コード <span id="count"></span></h2>
+<p id="empty" hidden>まだ登録がありません。</p>
+<table class="codes" id="table" hidden><thead><tr><th scope="col">設定日</th><th scope="col">会社名</th><th scope="col">担当者名</th><th scope="col">メールアドレス</th><th scope="col">紹介コード</th><th scope="col">操作</th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+</main>
+<script src="admin.js?v=1"></script>
+</body>
+</html>

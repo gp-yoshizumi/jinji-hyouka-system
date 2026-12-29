@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header class="top"><div class="in">
@@ -35,7 +35,7 @@
 <div class="f" data-need="people" data-say="人数を選んでください。"><label for="people">評価の対象になる人数 <em>必須</em></label><select id="people" name="people"><option value="">選んでください</option><option>40人以下</option><option>41〜100人</option><option>101〜200人</option><option>201人以上</option></select><p class="err" role="alert" hidden></p></div>
 <div class="f"><label for="steps">評価の段階</label><select id="steps" name="steps"><option value="">選んでください</option><option>一次まで</option><option>二次まで</option><option>三次まで</option><option>四次以上</option><option>わからない</option></select></div>
 <div class="f"><label for="pay">お支払いのご希望</label><select id="pay" name="pay"><option value="">選んでください</option><option>最初にまとめて支払う</option><option>1年間の保守を付ける</option><option>月額で支払う</option><option>決めていない</option></select></div>
-<div class="f"><label for="code">紹介コード</label><input id="code" name="code" autocomplete="off" maxlength="50" aria-describedby="code-h"><p class="hint" id="code-h">お持ちの方はご記入ください。最初にまとめてお支払いいただく金額を値引きします。</p></div>
+<div class="f"><label for="code">紹介コード</label><input id="code" name="code" autocomplete="off" maxlength="50" aria-describedby="code-h"><p class="hint" id="code-h">お持ちの方だけご記入ください。最初にまとめてお支払いいただく金額を値引きします。</p></div>
 <div class="f" data-need="nda" data-say="秘密保持契約書の進め方を選んでください。"><label for="nda">秘密保持契約書 <em>必須</em></label><select id="nda" name="nda"><option value="">選んでください</option><option>ガルベラのひな形を使う</option><option>自社のひな形を使う</option><option>相談して決める</option></select><p class="hint" id="nda-h">最初に締結する契約書です。どちらのひな形でも進められます。</p><p class="err" role="alert" hidden></p></div>
 <div class="f"><label for="when">ヒアリングのご希望日時</label><textarea id="when" name="when" rows="3" maxlength="500" placeholder="例：平日の午後、来週の火曜日か水曜日"></textarea><p class="hint" id="when-h">オンラインで行います。候補をいくつかお書きください。</p></div>
 <div class="f"><label for="body">ご要望</label><textarea id="body" name="body" rows="5" maxlength="4000" placeholder="例：次の評価から使いたい。評価シートは等級ごとに5種類ある。"></textarea></div>
