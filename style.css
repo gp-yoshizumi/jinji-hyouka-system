@@ -64,6 +64,18 @@ a{color:inherit}
 .hero .tofee{margin-top:clamp(12px,1.2vw,22px);font-weight:700}.hero .tofee a{display:inline-block;padding:6px 0;color:var(--red);text-underline-offset:5px}
 .top .in{max-width:none}
 
+/* メリット：左の見出しは比較表と同じ色分け（緑＝Excel、赤＝システム） */
+.merit{display:grid;grid-template-columns:230px minmax(0,1fr);margin-top:20px;background:#fff}
+h2+.merit{margin-top:40px}
+.merit h3{color:#fff;padding:26px 22px;font-size:20px}
+.merit .was{background:var(--sheet)}.merit .now{background:var(--red)}
+.merit ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;padding:6px 32px}
+.merit li{padding:20px 0;border-top:1px solid var(--line)}
+.merit li:nth-child(-n+2){border-top:0}
+.merit h4{margin:0;word-break:auto-phrase;text-wrap:balance;font-size:18px;line-height:1.5}
+.merit .now+ul h4{color:var(--red)}
+.merit p{margin-top:6px;font-size:15px;line-height:1.8}
+
 /* 実績 */
 .proof{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
 .big{color:var(--red);font-weight:700;line-height:1;white-space:nowrap}
@@ -218,6 +230,7 @@ a{color:inherit}
   .sec,.ask .in,.demos article{grid-template-columns:minmax(0,1fr)}
   .items{grid-template-columns:repeat(2,minmax(0,1fr))}
   .off,.corp{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .merit{grid-template-columns:minmax(0,1fr)}.merit h3{padding:12px 22px}.merit ul{padding:6px 22px}
 }
 @media(max-width:640px){
   .fee thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -229,6 +242,7 @@ a{color:inherit}
   .brand{flex:0 1 260px}.brand img{width:100%;flex:1}.top a.btn{display:none}.top .in{gap:12px}.top .btn{padding:8px;font-size:13px;white-space:nowrap}.menu summary{font-size:14px;white-space:nowrap}
   .est .three{grid-template-columns:minmax(0,1fr)}.sendbox .btn{width:100%;padding-inline:12px}
   .proof,.items,.off,.corp,.extra,.foot .who,.foot .isms{grid-template-columns:minmax(0,1fr)}
+  .merit ul{grid-template-columns:minmax(0,1fr)}.merit li:nth-child(2){border-top:1px solid var(--line)}
   .flows li{grid-template-columns:minmax(0,1fr)}
   .steps li{grid-template-columns:40px minmax(0,1fr);gap:6px 12px}
   .steps li p{grid-column:2}
