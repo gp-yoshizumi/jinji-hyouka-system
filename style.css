@@ -122,7 +122,7 @@ h2+.merit{margin-top:40px}
 .fees dt span{display:block;font-size:15px;font-weight:400}
 .calc{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px;font-size:18px;font-weight:700;line-height:1.4;margin-bottom:10px}
 .calc span{white-space:nowrap}
-.calc i{font-style:normal;font-size:26px}
+.calc small{font-size:16px}
 .fees b{font-variant-numeric:tabular-nums}
 .calc b,.fee td b{font-size:clamp(30px,3.4vw,42px);line-height:1.2;color:var(--red);margin:0 3px}
 .fee{width:100%;max-width:560px;border-collapse:collapse}
