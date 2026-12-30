@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header class="top"><div class="in">
@@ -32,7 +32,8 @@
 <div class="f"><label for="dept">部署・役職</label><input id="dept" name="dept" autocomplete="organization-title" maxlength="100"></div>
 <div class="f" data-need="person" data-say="お名前をご記入ください。"><label for="person">お名前 <em>必須</em></label><input id="person" name="person" autocomplete="name" maxlength="100"><p class="err" role="alert" hidden></p></div>
 <div class="f" data-need="email" data-say="メールアドレスをご記入ください。"><label for="email">メールアドレス <em>必須</em></label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-h"><p class="hint" id="email-h">勤務先のメールアドレスをご記入ください。フリーメールアドレスからのお問い合わせはお受けしておりません。</p><p class="err" role="alert" hidden></p></div>
-<div class="f" data-need="kinds" data-say="評価の種類の数を選んでください。"><label for="kinds">評価の種類の数 <em>必須</em></label><select id="kinds" name="kinds"><option value="">選んでください</option><option>1種類</option><option>2種類</option><option>3種類</option><option>4種類以上</option><option>わからない</option></select><p class="err" role="alert" hidden></p></div>
+<div class="f" data-need="sheets" data-say="評価シートの数を選んでください。"><label for="sheets">評価シートの数 <em>必須</em></label><select id="sheets" name="sheets"><option value="">選んでください</option><option>1つ</option><option>2つ</option><option>3つ</option><option>4つ</option><option>5つ</option><option>6つ</option><option>7つ</option><option>8つ</option><option>9つ</option><option>10以上</option><option>わからない</option></select><p class="err" role="alert" hidden></p></div>
+<div class="f" data-need="people" data-say="人数を選んでください。"><label for="people">評価の対象になる人数 <em>必須</em></label><select id="people" name="people"><option value="">選んでください</option><option>40人以下</option><option>41〜100人</option><option>101〜200人</option><option>201人以上</option></select><p class="err" role="alert" hidden></p></div>
 <div class="f"><label for="steps">評価の段階</label><select id="steps" name="steps"><option value="">選んでください</option><option>一次まで</option><option>二次まで</option><option>三次まで</option><option>四次以上</option><option>わからない</option></select></div>
 <div class="f"><label for="code">紹介コード</label><input id="code" name="code" autocomplete="off" maxlength="50" aria-describedby="code-h"><p class="hint" id="code-h">お持ちの方だけご記入ください。</p></div>
 <div class="f" data-need="nda" data-say="秘密保持契約書の進め方を選んでください。"><label for="nda">秘密保持契約書 <em>必須</em></label><select id="nda" name="nda"><option value="">選んでください</option><option>ガルベラのひな形を使う</option><option>自社のひな形を使う</option><option>相談して決める</option></select><p class="hint" id="nda-h">最初に締結する契約書です。どちらのひな形でも進められます。</p><p class="err" role="alert" hidden></p></div>
