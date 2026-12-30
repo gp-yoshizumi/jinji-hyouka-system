@@ -37,7 +37,7 @@ a{color:inherit}
 .top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:0 max(5vw,18px)}
 .top .in{display:flex;align-items:center;gap:24px;min-height:72px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:700;font-size:15px;line-height:1.4;margin-right:auto}
-.brand img{width:132px;flex:none}
+.brand img{width:clamp(270px,25vw,360px);flex:none}
 .top nav{display:flex;gap:24px;font-size:15px}
 .top nav a,.menu a{text-decoration:none}
 .top nav a:hover,.menu a:hover{color:var(--red);text-decoration:underline;text-underline-offset:6px}
@@ -210,9 +210,7 @@ a{color:inherit}
 .sendbox .btn{font-family:inherit;font-size:17px;border:0;cursor:pointer;min-height:58px;padding-inline:40px}
 .sendbox .btn:disabled{opacity:.6;cursor:default}
 
-@media(max-width:1300px){.brand span{display:none}}
-@media(max-width:1120px){.top nav{display:none}.menu{display:block}}
-@media(max-width:1120px) and (min-width:641px){.brand span{display:inline}}
+@media(max-width:1300px){.top nav{display:none}.menu{display:block}}
 @media(max-width:900px){
   .fee th,.fee td{padding-inline:12px}.fee td{white-space:nowrap}
   .sec,.ask .in,.demos article{grid-template-columns:minmax(0,1fr)}
@@ -226,7 +224,7 @@ a{color:inherit}
   .fee tbody th,.fee td{padding:3px 4px;border:0}
   .fee td[data-l]{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;white-space:nowrap}
   .fee td[data-l]::before{content:attr(data-l);margin-right:auto}.fee td b{font-size:25px;margin:0 2px 0 5px}
-  .brand img{width:80px}.top .in{gap:8px}.top .btn{padding:8px;font-size:13px;white-space:nowrap}.menu summary{font-size:14px;white-space:nowrap}
+  .brand{flex:0 1 260px}.brand img{width:100%;flex:1}.top a.btn{display:none}.top .in{gap:12px}.top .btn{padding:8px;font-size:13px;white-space:nowrap}.menu summary{font-size:14px;white-space:nowrap}
   .est .three{grid-template-columns:minmax(0,1fr)}.sendbox .btn{width:100%;padding-inline:12px}
   .proof,.items,.off,.corp,.extra,.foot .who,.foot .isms{grid-template-columns:minmax(0,1fr)}
   .flows li{grid-template-columns:minmax(0,1fr)}
@@ -243,7 +241,6 @@ a{color:inherit}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .nw{display:inline-block}
 .cert img{width:316px}
-@media(max-width:350px){.top .btn{display:none}}
 @media(max-width:1120px){
   .hero{display:block;min-height:0}
   .hero::before{display:none}
