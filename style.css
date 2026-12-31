@@ -118,6 +118,7 @@ h2+.merit{margin-top:40px}
 .fees{margin:40px 0 18px;border-bottom:1px solid #c9bebd}
 .fees>div{display:grid;grid-template-columns:260px minmax(0,1fr);gap:14px 28px;padding:30px 0;border-top:1px solid #c9bebd}
 .fees dd{margin:0}
+.fees dd p:not(.calc)+p{margin-top:12px}
 .fees dt{font-size:21px;font-weight:700;line-height:1.5}
 .fees dt span{display:block;font-size:15px;font-weight:400}
 .calc{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px;font-size:18px;font-weight:700;line-height:1.4;margin-bottom:10px}
@@ -187,6 +188,25 @@ h2+.merit{margin-top:40px}
 .doc h2{font-size:22px;margin:48px 0 14px}
 .doc p+p{margin-top:18px}
 .doc ul{list-style:disc;padding-left:1.4em;margin-top:18px}
+.doc.wide{max-width:960px}
+.doc h2 span{display:block;font-size:17px;color:var(--red);margin-top:4px}
+.doc h3{font-size:18px;margin-top:30px}
+.doc section{scroll-margin-top:90px}
+.jump{display:flex;flex-wrap:wrap;gap:6px 28px}
+.spec{width:100%;border-collapse:collapse;margin-top:20px;border-top:2px solid var(--ink)}
+.spec th,.spec td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.7}
+.spec tbody th{width:220px;background:var(--pale)}
+.spec thead th{background:var(--ink);color:#fff;font-size:15px;line-height:1.5}
+.spec thead th:nth-child(2){background:var(--red)}
+.diff+.note{margin-top:14px}
+@media(max-width:640px){
+  .spec thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .spec,.spec tbody,.spec tr,.spec tbody th,.spec td{display:block;width:auto}
+  .spec tbody th{padding:10px 12px;border:0}
+  .spec td{padding:10px 12px 16px}
+  .diff td{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px;padding:8px 12px;font-size:15px}
+  .diff td::before{content:attr(data-l)}
+}
 .doc .cert{border:1px solid var(--line);border-top:6px solid var(--red);margin-top:16px}
 .doc .cert img{width:300px}
 
